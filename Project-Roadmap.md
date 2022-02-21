@@ -4,6 +4,6 @@
 
 * ### [Create graphics component:](wiki/Project-Roadmap#create-graphics-component)
 
-* ### **Create Physics Component:**
+* ### [Create physics component:](wiki/Project-Roadmap#create-physics-component)
 
-* ### **Create Steering Component:**
+* ### [Create steering component:](wiki/Project-Roadmap#create-steering-component)
