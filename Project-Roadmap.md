@@ -1,9 +1,9 @@
 * [[Create singleton for world assets:| Singleton for world assets]]
 
-*  [Create base game object:](wiki/Project-Roadmap#create-base-game-object)
+* [[Create base game object:| Base game object]]
 
-*  [Create graphics component:](wiki/Project-Roadmap#create-graphics-component)
+* [[Create graphics component:| Graphics component]]
 
-*  [Create physics component:](wiki/Project-Roadmap#create-physics-component)
+* [[Create physics component:| Physics componet]]
 
-*  [Create steering component:](wiki/Project-Roadmap#create-steering-component)
+* [[Create steering component:| Steering component]]
