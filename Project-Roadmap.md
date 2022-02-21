@@ -1,4 +1,4 @@
-* ### [[Create singleton for world assets:|nameofwikipage]]
+* ### [[Create singleton for world assets:| Singleton for world assets]]
 
 * ### [Create base game object:](wiki/Project-Roadmap#create-base-game-object)
 
