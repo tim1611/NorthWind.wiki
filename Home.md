@@ -1,4 +1,4 @@
-### **Project Road map:**
+### **Project Objectives:**
 
 * [[Create singleton for world assets:| Singleton for world assets]]
 
