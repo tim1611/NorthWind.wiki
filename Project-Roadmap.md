@@ -1,4 +1,4 @@
-### **Create singleton for world assets:**
+* ### **Create singleton for world assets:**
 ***
 ### **Create base game object:**
 ***
