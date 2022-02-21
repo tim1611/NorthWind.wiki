@@ -1,0 +1,1 @@
+Singleton for world assets
